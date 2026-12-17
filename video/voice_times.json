@@ -1,0 +1,750 @@
+[
+ {
+  "section": 1,
+  "length": 74.488,
+  "clauses": [
+   {
+    "section": 1,
+    "start": 1.1,
+    "end": 1.54,
+    "text": "Hi,",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 1.94,
+    "end": 2.72,
+    "text": "I'm Lukas.",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 3.2,
+    "end": 5.34,
+    "text": "Jobs have been in the news a lot this year.",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 5.8,
+    "end": 6.54,
+    "text": "In November,",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 6.95,
+    "end": 9.97,
+    "text": "unemployment was down to 4 percent,",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 10.34,
+    "end": 15.81,
+    "text": "yet the number of jobs fell by about 6,000.",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 15.99,
+    "end": 19.08,
+    "text": "But that small number hides a lot of movement.",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 19.2,
+    "end": 20.13,
+    "text": "In October,",
+    "pause_after": false
+   },
+   {
+    "section": 1,
+    "start": 20.13,
+    "end": 23.69,
+    "text": "employers hired more than 5 million people,",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 24.22,
+    "end": 26.25,
+    "text": "while almost as many left their jobs.",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 26.72,
+    "end": 28.8,
+    "text": "So I looked at hiring itself.",
+    "pause_after": false
+   },
+   {
+    "section": 1,
+    "start": 28.8,
+    "end": 31.96,
+    "text": "Can we forecast next month's change in hires?",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 32.09,
+    "end": 32.93,
+    "text": "First,",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 33.09,
+    "end": 36.26,
+    "text": "we need to know what moves employment.",
+    "pause_after": false
+   },
+   {
+    "section": 1,
+    "start": 36.26,
+    "end": 37.9,
+    "text": "I used four papers,",
+    "pause_after": false
+   },
+   {
+    "section": 1,
+    "start": 37.9,
+    "end": 41.26,
+    "text": "and each one points to a different force.",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 41.62,
+    "end": 44.97,
+    "text": "Higher interest rates make borrowing expensive,",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 45.12,
+    "end": 46.61,
+    "text": "so firms hire less.",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 46.83,
+    "end": 49.59,
+    "text": "When workers can push for higher wages,",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 49.75,
+    "end": 51.58,
+    "text": "hiring gets more costly.",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 52.37,
+    "end": 55.67,
+    "text": "Imports from China replaced factory jobs.",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 55.92,
+    "end": 57.81,
+    "text": "And when house prices fall,",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 57.93,
+    "end": 59.31,
+    "text": "families spend less,",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 59.5,
+    "end": 61.78,
+    "text": "and local businesses cut jobs.",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 61.98,
+    "end": 64.64,
+    "text": "I turned each one into a monthly input,",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 64.85,
+    "end": 67.68,
+    "text": "using pay after inflation for wages.",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 68.04,
+    "end": 70.72,
+    "text": "I also tried the S&P 500,",
+    "pause_after": true
+   },
+   {
+    "section": 1,
+    "start": 70.92,
+    "end": 73.81,
+    "text": "because stock prices react quickly to news.",
+    "pause_after": true
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "length": 61.23,
+  "clauses": [
+   {
+    "section": 2,
+    "start": 0.01,
+    "end": 5.28,
+    "text": "My main data set is called JOLTS,",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 5.49,
+    "end": 11.03,
+    "text": "a monthly survey of employers by the Bureau of Labor Statistics.",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 11.41,
+    "end": 15.33,
+    "text": "It counts everyone added to a payroll that month,",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 15.55,
+    "end": 17.01,
+    "text": "including part-time,",
+    "pause_after": false
+   },
+   {
+    "section": 2,
+    "start": 17.01,
+    "end": 19.08,
+    "text": "seasonal and rehired workers.",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 19.39,
+    "end": 25.19,
+    "text": "I use January 2001 to October 2026.",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 25.47,
+    "end": 27.44,
+    "text": "Two things stand out.",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 27.65,
+    "end": 29.07,
+    "text": "The first is the economy.",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 29.74,
+    "end": 35.75,
+    "text": "Hires fell by about a quarter between 2007 and 2009.",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 36.23,
+    "end": 37.78,
+    "text": "And in May 2020,",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 38.17,
+    "end": 39.59,
+    "text": "as businesses reopened,",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 40.15,
+    "end": 41.95,
+    "text": "they doubled in a single month.",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 42.6,
+    "end": 44.5,
+    "text": "The second is the season.",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 44.92,
+    "end": 48.82,
+    "text": "Hires usually jump in January and fall in November and December.",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 49.05,
+    "end": 51.05,
+    "text": "In the years I used to fit the models,",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 51.32,
+    "end": 56.61,
+    "text": "the month alone explains about 92 percent of the variation in the monthly changes.",
+    "pause_after": true
+   },
+   {
+    "section": 2,
+    "start": 57.3,
+    "end": 59.94,
+    "text": "So the real challenge is to beat the calendar.",
+    "pause_after": true
+   }
+  ]
+ },
+ {
+  "section": 3,
+  "length": 24.24,
+  "clauses": [
+   {
+    "section": 3,
+    "start": 0.39,
+    "end": 2.49,
+    "text": "I split the data by time.",
+    "pause_after": true
+   },
+   {
+    "section": 3,
+    "start": 2.83,
+    "end": 5.52,
+    "text": "The first 60 percent is for fitting the models,",
+    "pause_after": true
+   },
+   {
+    "section": 3,
+    "start": 5.8,
+    "end": 8.97,
+    "text": "the next 20 percent is for choosing between them,",
+    "pause_after": true
+   },
+   {
+    "section": 3,
+    "start": 9.19,
+    "end": 12.49,
+    "text": "and the last 20 percent is the final test.",
+    "pause_after": true
+   },
+   {
+    "section": 3,
+    "start": 13.41,
+    "end": 14.82,
+    "text": "I ran that test once,",
+    "pause_after": false
+   },
+   {
+    "section": 3,
+    "start": 14.82,
+    "end": 17.17,
+    "text": "with the rules written down first.",
+    "pause_after": true
+   },
+   {
+    "section": 3,
+    "start": 17.48,
+    "end": 20.91,
+    "text": "I also delayed each input to match when it's published,",
+    "pause_after": false
+   },
+   {
+    "section": 3,
+    "start": 20.91,
+    "end": 23.14,
+    "text": "so the models never see the future.",
+    "pause_after": true
+   }
+  ]
+ },
+ {
+  "section": 4,
+  "length": 23.451,
+  "clauses": [
+   {
+    "section": 4,
+    "start": 0.5,
+    "end": 1.8,
+    "text": "I compared four kinds of model.",
+    "pause_after": true
+   },
+   {
+    "section": 4,
+    "start": 2.39,
+    "end": 4.04,
+    "text": "The simplest uses the average change for each month of the year.",
+    "pause_after": true
+   },
+   {
+    "section": 4,
+    "start": 4.8,
+    "end": 5.45,
+    "text": "Next is SARIMA,",
+    "pause_after": false
+   },
+   {
+    "section": 4,
+    "start": 5.45,
+    "end": 8.32,
+    "text": "which learns from its own recent errors and from the same month last year.",
+    "pause_after": true
+   },
+   {
+    "section": 4,
+    "start": 8.52,
+    "end": 11.79,
+    "text": "SARIMAX adds the S&P 500's change over the past year.",
+    "pause_after": true
+   },
+   {
+    "section": 4,
+    "start": 13.08,
+    "end": 14.2,
+    "text": "Last are the Kalman filters.",
+    "pause_after": false
+   },
+   {
+    "section": 4,
+    "start": 14.2,
+    "end": 16.36,
+    "text": "They treat the true trend in hiring as something hidden,",
+    "pause_after": false
+   },
+   {
+    "section": 4,
+    "start": 16.36,
+    "end": 17.89,
+    "text": "and update their estimate every month.",
+    "pause_after": true
+   },
+   {
+    "section": 4,
+    "start": 18.05,
+    "end": 19.35,
+    "text": "I gave them the four inputs from the papers.",
+    "pause_after": true
+   },
+   {
+    "section": 4,
+    "start": 19.51,
+    "end": 20.85,
+    "text": "Each filter has a twin without the inputs,",
+    "pause_after": true
+   },
+   {
+    "section": 4,
+    "start": 21.06,
+    "end": 22.36,
+    "text": "so I can see what the inputs add.",
+    "pause_after": true
+   }
+  ]
+ },
+ {
+  "section": 5,
+  "length": 22.452,
+  "clauses": [
+   {
+    "section": 5,
+    "start": 1.33,
+    "end": 3.45,
+    "text": "On the validation years,",
+    "pause_after": true
+   },
+   {
+    "section": 5,
+    "start": 3.65,
+    "end": 6.71,
+    "text": "SARIMAX with the S&P 500 came first,",
+    "pause_after": true
+   },
+   {
+    "section": 5,
+    "start": 6.96,
+    "end": 9.04,
+    "text": "with an error of 9.3,",
+    "pause_after": false
+   },
+   {
+    "section": 5,
+    "start": 9.04,
+    "end": 11.78,
+    "text": "against 9.6 for plain SARIMA.",
+    "pause_after": true
+   },
+   {
+    "section": 5,
+    "start": 12.2,
+    "end": 17.65,
+    "text": "These errors are large because those years include COVID.",
+    "pause_after": true
+   },
+   {
+    "section": 5,
+    "start": 18.09,
+    "end": 19.28,
+    "text": "The lead was small,",
+    "pause_after": true
+   },
+   {
+    "section": 5,
+    "start": 19.66,
+    "end": 20.92,
+    "text": "but this was my choice.",
+    "pause_after": true
+   }
+  ]
+ },
+ {
+  "section": 6,
+  "length": 36.454,
+  "clauses": [
+   {
+    "section": 6,
+    "start": 0.43,
+    "end": 2.03,
+    "text": "On the final test,",
+    "pause_after": true
+   },
+   {
+    "section": 6,
+    "start": 2.18,
+    "end": 3.09,
+    "text": "it didn't hold up.",
+    "pause_after": true
+   },
+   {
+    "section": 6,
+    "start": 4.05,
+    "end": 8.1,
+    "text": "My chosen model had an error of 4.4 percentage points,",
+    "pause_after": true
+   },
+   {
+    "section": 6,
+    "start": 8.34,
+    "end": 10.45,
+    "text": "and came sixth out of fifteen.",
+    "pause_after": true
+   },
+   {
+    "section": 6,
+    "start": 10.77,
+    "end": 13.09,
+    "text": "Plain SARIMA did slightly better,",
+    "pause_after": false
+   },
+   {
+    "section": 6,
+    "start": 13.09,
+    "end": 14.18,
+    "text": "at 4.2,",
+    "pause_after": false
+   },
+   {
+    "section": 6,
+    "start": 14.18,
+    "end": 16.73,
+    "text": "but that gap is small enough to be luck.",
+    "pause_after": true
+   },
+   {
+    "section": 6,
+    "start": 17.36,
+    "end": 21.73,
+    "text": "The Kalman filters with economic inputs did worse than their twins without them.",
+    "pause_after": true
+   },
+   {
+    "section": 6,
+    "start": 21.95,
+    "end": 23.21,
+    "text": "And the lowest error,",
+    "pause_after": true
+   },
+   {
+    "section": 6,
+    "start": 23.45,
+    "end": 24.19,
+    "text": "3.5,",
+    "pause_after": false
+   },
+   {
+    "section": 6,
+    "start": 24.19,
+    "end": 26.17,
+    "text": "came from one of the simplest models:",
+    "pause_after": false
+   },
+   {
+    "section": 6,
+    "start": 26.17,
+    "end": 27.65,
+    "text": "the average for each month,",
+    "pause_after": true
+   },
+   {
+    "section": 6,
+    "start": 27.89,
+    "end": 29.48,
+    "text": "plus the last two months.",
+    "pause_after": true
+   },
+   {
+    "section": 6,
+    "start": 29.73,
+    "end": 31.16,
+    "text": "I only saw that after the test,",
+    "pause_after": true
+   },
+   {
+    "section": 6,
+    "start": 31.58,
+    "end": 34.35,
+    "text": "so I'd need new data to call it the winner.",
+    "pause_after": true
+   }
+  ]
+ },
+ {
+  "section": 7,
+  "length": 17.855,
+  "clauses": [
+   {
+    "section": 7,
+    "start": 0.79,
+    "end": 2.92,
+    "text": "There are limits to this.",
+    "pause_after": true
+   },
+   {
+    "section": 7,
+    "start": 3.1,
+    "end": 6.22,
+    "text": "I tested one series over 62 months.",
+    "pause_after": true
+   },
+   {
+    "section": 7,
+    "start": 6.38,
+    "end": 8.94,
+    "text": "I used today's revised numbers,",
+    "pause_after": true
+   },
+   {
+    "section": 7,
+    "start": 9.82,
+    "end": 11.94,
+    "text": "not the ones first published.",
+    "pause_after": true
+   },
+   {
+    "section": 7,
+    "start": 12.46,
+    "end": 16.27,
+    "text": "And COVID had a big influence on which model I chose.",
+    "pause_after": true
+   }
+  ]
+ },
+ {
+  "section": 8,
+  "length": 30.486,
+  "clauses": [
+   {
+    "section": 8,
+    "start": 1.82,
+    "end": 2.24,
+    "text": "So,",
+    "pause_after": false
+   },
+   {
+    "section": 8,
+    "start": 2.24,
+    "end": 6.25,
+    "text": "the season was the most useful thing to know.",
+    "pause_after": true
+   },
+   {
+    "section": 8,
+    "start": 6.55,
+    "end": 11.2,
+    "text": "The forces in those papers may well shape employment over years,",
+    "pause_after": false
+   },
+   {
+    "section": 8,
+    "start": 11.2,
+    "end": 15.26,
+    "text": "but they gave no confirmed improvement one month ahead,",
+    "pause_after": true
+   },
+   {
+    "section": 8,
+    "start": 15.44,
+    "end": 18.64,
+    "text": "and neither did the stock market.",
+    "pause_after": true
+   },
+   {
+    "section": 8,
+    "start": 18.86,
+    "end": 23.22,
+    "text": "What I learned is that a model can look best when you choose it,",
+    "pause_after": true
+   },
+   {
+    "section": 8,
+    "start": 23.38,
+    "end": 25.12,
+    "text": "and still lose on new data.",
+    "pause_after": true
+   },
+   {
+    "section": 8,
+    "start": 25.26,
+    "end": 27.69,
+    "text": "That's why the final test matters.",
+    "pause_after": true
+   },
+   {
+    "section": 8,
+    "start": 28.1,
+    "end": 28.94,
+    "text": "Thanks for watching.",
+    "pause_after": true
+   }
+  ]
+ }
+]

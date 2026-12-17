@@ -1,0 +1,16 @@
+model,MSE,RMSE,MAE,"RMSE, training-only settings","MAE, training-only settings"
+"B2: month average + lags 1, 2",12.173,3.489,2.84,3.641,2.931
+B1: month average + lag 1,12.926,3.595,2.874,3.955,3.236
+Month average,16.067,4.008,3.112,4.485,3.677
+"SARIMA (1,0,0)(0,1,1)12",17.493,4.183,3.326,4.402,3.461
+"SARIMA (0,0,1)(0,1,1)12",17.607,4.196,3.383,4.263,3.366
+SARIMAX with S&P 500,18.968,4.355,3.379,4.178,3.151
+"13: SARIMAX (1,0,1)(0,1,1)12 + S&P 500",19.026,4.362,3.377,4.195,3.158
+"SARIMA (1,0,0)(1,0,0)12",19.99,4.471,3.489,4.207,3.36
+"15: Kalman twin, no inputs + season",20.375,4.514,3.576,4.381,3.42
+"Kalman twin, no inputs",23.806,4.879,3.957,4.349,3.523
+Same month last year,24.536,4.953,3.923,4.953,3.923
+"16: Kalman, hires + quits + openings",25.619,5.062,4.071,4.02,3.109
+14: Kalman with inputs + season,32.616,5.711,4.593,5.307,4.271
+Kalman with inputs,50.035,7.074,5.83,5.526,4.509
+Zero,189.021,13.749,10.983,13.749,10.983

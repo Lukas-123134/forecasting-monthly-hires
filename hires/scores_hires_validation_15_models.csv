@@ -1,0 +1,16 @@
+model,MSE all,RMSE all,MAE all,RMSE before COVID,MAE before COVID
+SARIMAX with S&P 500,86.75,9.31,4.67,2.46,2.0
+SARIMAX with 49-industry stocks (replaced),87.97,9.38,4.68,2.51,2.03
+14: Kalman with inputs + season,92.66,9.63,5.18,2.8,2.3
+"SARIMA (0,0,1)(0,1,1)12",92.91,9.64,4.91,2.59,2.08
+"13: SARIMAX (1,0,1)(0,1,1)12 + S&P 500",93.32,9.66,4.99,2.48,2.08
+"B2: month average + lags 1, 2",93.79,9.68,4.89,2.78,2.26
+"15: Kalman twin, no inputs + season",96.85,9.84,5.19,2.69,2.21
+B1: month average + lag 1,110.39,10.51,5.28,2.99,2.43
+"SARIMA (1,0,0)(0,1,1)12",113.13,10.64,5.56,2.75,2.3
+Month average,116.62,10.8,4.86,3.35,2.56
+Kalman with inputs,157.6,12.55,6.65,3.25,2.66
+"Kalman twin, no inputs",166.67,12.91,6.78,3.22,2.59
+"SARIMA (1,0,0)(1,0,0)12",204.17,14.29,7.85,3.48,2.86
+Same month last year,228.89,15.13,7.43,3.96,3.05
+Zero,276.95,16.64,12.58,14.04,11.71

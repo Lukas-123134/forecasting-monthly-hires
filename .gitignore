@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.DS_Store
+# Yahoo Finance data: downloaded by hires/prepare_sp500.py, not redistributed
+data/raw/etf/
+hires/extra_sp500*.csv
+hires/*.png
+video/out/
+video/voice/

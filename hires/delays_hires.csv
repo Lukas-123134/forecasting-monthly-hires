@@ -1,0 +1,6 @@
+input,months_older_than_forecast_month,example_month,example_published,reason
+interest_rate,1,2026-10,by 2026-11-02 (assumed),monthly average is posted at the start of the next month
+pay,1,2026-10,2026-11-06,out weeks before hires
+consumer_prices,1,2026-10,2026-11-10,out weeks before hires
+china_imports,2,2026-10,2026-12-08,October imports came out a week after October hires
+house_prices,2,2026-10,2026-12-29,October house prices come out four weeks after October hires
